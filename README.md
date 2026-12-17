@@ -6,6 +6,16 @@
 
 
 
+<div align="center">
+
+<h2>🧑‍🎓 Keep Learning, Keep Growing!</h2>
+
+<img src="./krushna_student_jump_animation.gif"
+     width="300"
+     alt="Krushna jumping student animation"/>
+
+</div>
+
 
 <!-- Typing Animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Krushna+Puri;B.Tech+Student;Aspiring+Software+Developer;C%2B%2B+%7C+Java+%7C+Python+Learner;Always+Learning+New+Things+%F0%9F%9A%80" alt="Typing SVG"/>

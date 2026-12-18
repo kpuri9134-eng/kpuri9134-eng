@@ -35,7 +35,8 @@
 - 🎯 Working towards becoming a skilled Software Developer.
 - 🤝 Interested in Open Source and collaborating on projects.
 
----
+---<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1fbb0a21-6cda-4922-b824-83fdd2ab8380" />
+
 
 ## 🛠️ Languages and Tools
 
